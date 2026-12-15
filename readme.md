@@ -1,10 +1,8 @@
 # Pi Eternity: 50 Universe Circle Map
 
 <img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/611f3099-288d-4a16-8524-e38698419a5e" />
-<img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/193b53ac-c337-4c25-b8db-dfe55d716a78" />
-<img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/df75f0be-f522-43ec-9d15-b1c5e2344bea" />
 
-<img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/d3ce9972-dacf-4415-a3af-978a9fcdf51b" />
+<img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/193b53ac-c337-4c25-b8db-dfe55d716a78" />
 
 All three:
 X and Y: identical 20-meter increments
