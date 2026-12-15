@@ -1,4 +1,4 @@
-# Pi Eternity: All 50 Universes, Fully Expanded Formulas
+# Pi Eternity: First 50 Universes, Fully Expanded Formulas
 
 License Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
 
