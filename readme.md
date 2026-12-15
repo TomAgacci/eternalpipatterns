@@ -2,6 +2,8 @@
 
 License Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
 
+Each universe follows the original pi.
+
 Each row gives four exact formulas for the same irrational decimal tail. frac(x)=x-floor(x).
 
 | Universe | Move left | K | Decimal | Formula 1 | Formula 2 | Formula 3 | Formula 4 |
