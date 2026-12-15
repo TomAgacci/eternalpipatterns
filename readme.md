@@ -1,5 +1,17 @@
 # Pi Eternity: 50 Universe Circle Map
 
+<img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/611f3099-288d-4a16-8524-e38698419a5e" />
+<img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/96ebe827-3bb4-4dd4-b650-aa52304c940f" />
+<img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/d3ce9972-dacf-4415-a3af-978a9fcdf51b" />
+
+All three:
+X and Y: identical 20-meter increments
+Scale: 1:1
+Radius: 45 m
+Diameter: 90 m
+Circle width and height: 855 × 855 pixels
+The green marker is the only difference between the three circles.
+
 License Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
 
 This is a proposed mathematical model using shifted decimal tails of pi, not evidence of new universes or different geometric values of pi. The Euclidean circle formulas always use the ordinary constant pi.
