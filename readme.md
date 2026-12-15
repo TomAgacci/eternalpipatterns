@@ -1,7 +1,7 @@
 # Pi Eternity: 50 Universe Circle Map
 
 <img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/611f3099-288d-4a16-8524-e38698419a5e" />
-
+<img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/e3adc7b7-c9a4-4b04-8cb8-55a1c5e619b9" />
 <img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/193b53ac-c337-4c25-b8db-dfe55d716a78" />
 
 All three:
